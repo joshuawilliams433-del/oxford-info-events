@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T14:09:42Z",
+ "updated": "2026-11-29T14:12:03Z",
  "count": 21,
  "events": [
   {
@@ -19,24 +19,6 @@
    "when": "Most evenings — check times",
    "venue": "Christ Church Cathedral",
    "source": "curated"
-  },
-  {
-   "id": "ev-de5b84b8fe62",
-   "name": "The R&B Orchestra in Oxford!",
-   "categories": [
-    "events"
-   ],
-   "latitude": 51.747068,
-   "longitude": -1.235117,
-   "summary": "R&B · O2 Academy Oxford",
-   "details": "Get ready to experience the golden era of R&B reimagined by a live orchestra. The R&B Orchestra in Oxford! Step into a world where the smoothest R&B anthems are reimagined by a breathtaking live orchestra. From the heartfelt ballads of the '90s R&B to the club classics of the 2000s and beyond, this is more than just a concert-it's a love letter to R&B. Expect to hear the soulful sounds of Alicia Keys, Usher, Brandy, Mary J. Blige, TLC, Ne-Yo, Destiny's Child and more-performed by an ensemble of talented musicans and vocalists like you've never heard them before. Join us for a unique R&B…",
-   "address": "190 Cowley Road, OX4 1UE",
-   "website": "https://www.ticketmaster.co.uk/the-rb-orchestra-in-oxford-oxford-28-11-2026/event/3E0064DED05B8490",
-   "when": "Sat 28 Nov · 19:00",
-   "startsAt": "2026-11-28T19:00:00Z",
-   "imageURL": "https://s1.ticketm.net/dam/c/48b/2352e3b5-8496-496b-97a3-e605177e848b_105851_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-   "venue": "O2 Academy Oxford",
-   "source": "ticketmaster"
   },
   {
    "id": "ev-3c9ab7d30279",
@@ -199,6 +181,24 @@
    "startsAt": "2026-12-19T18:00:00Z",
    "imageURL": "https://s1.ticketm.net/dam/c/f7b/ef64d601-8740-43cd-86ea-ed9b392e4f7b_105961_TABLET_LANDSCAPE_LARGE_16_9.jpg",
    "venue": "Holywell Music Room",
+   "source": "ticketmaster"
+  },
+  {
+   "id": "ev-a5ce4c2124bd",
+   "name": "The Smyths (Tribute to The Smiths)",
+   "categories": [
+    "events"
+   ],
+   "latitude": 51.747068,
+   "longitude": -1.235117,
+   "summary": "O2 Academy Oxford",
+   "details": "Security - Bag Policy: Large bags including rucksacks are not allowed. There are no facilities to leave large bags or luggage. If you really have to bring a bag - and it's preferable you don't, please make sure it's small. Only one small bag per person is permitted and it must not be bigger than A4 size. Height: 28.7cm Width: 21cm Depth: 15cm",
+   "address": "190 Cowley Road, OX4 1UE",
+   "website": "https://www.ticketmaster.co.uk/the-smyths-tribute-to-the-smiths-oxford-19-12-2026/event/3E00642F2EC59CD5",
+   "when": "Sat 19 Dec · 19:00",
+   "startsAt": "2026-12-19T19:00:00Z",
+   "imageURL": "https://s1.ticketm.net/dam/a/143/aa443597-c667-4a24-bb44-11a2d25f0143_SOURCE",
+   "venue": "O2 Academy Oxford",
    "source": "ticketmaster"
   },
   {
