@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-30T16:52:04Z",
- "count": 21,
+ "updated": "2026-12-01T23:49:24Z",
+ "count": 19,
  "events": [
   {
    "id": "evensong",
@@ -199,42 +199,6 @@
    "startsAt": "2026-12-19T19:00:00Z",
    "imageURL": "https://s1.ticketm.net/dam/a/143/aa443597-c667-4a24-bb44-11a2d25f0143_SOURCE",
    "venue": "O2 Academy Oxford",
-   "source": "ticketmaster"
-  },
-  {
-   "id": "ev-bd42c2931a3d",
-   "name": "Bellowhead",
-   "categories": [
-    "events"
-   ],
-   "latitude": 51.754,
-   "longitude": -1.26035,
-   "summary": "Folk · New Theatre Oxford",
-   "details": "Live at New Theatre Oxford.",
-   "address": "George Street, OX1 2AG",
-   "website": "https://www.ticketmaster.co.uk/bellowhead-oxford-30-11-2026/event/360063749B995D94",
-   "when": "Mon 30 Nov · 19:00",
-   "startsAt": "2026-11-30T19:00:00Z",
-   "imageURL": "https://s1.ticketm.net/dam/a/dd2/546416f4-af1a-4c82-b2c5-0075fe63fdd2_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-   "venue": "New Theatre Oxford",
-   "source": "ticketmaster"
-  },
-  {
-   "id": "ev-714d278e77bf",
-   "name": "The Holiday: The Film with Live orchestra",
-   "categories": [
-    "events"
-   ],
-   "latitude": 51.754,
-   "longitude": -1.26035,
-   "summary": "Music · New Theatre Oxford",
-   "details": "Live at New Theatre Oxford.",
-   "address": "George Street, OX1 2AG",
-   "website": "https://www.ticketmaster.co.uk/the-holiday-the-film-with-live-oxford-01-12-2026/event/3600646BF90FB083",
-   "when": "Tue 1 Dec · 19:30",
-   "startsAt": "2026-12-01T19:30:00Z",
-   "imageURL": "https://s1.ticketm.net/dam/c/aae/b503db1a-c908-473b-a218-96d123cd5aae_105501_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-   "venue": "New Theatre Oxford",
    "source": "ticketmaster"
   },
   {
