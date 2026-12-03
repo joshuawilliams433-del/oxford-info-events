@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T23:49:24Z",
- "count": 19,
+ "updated": "2026-12-03T04:57:52Z",
+ "count": 18,
  "events": [
   {
    "id": "evensong",
@@ -199,24 +199,6 @@
    "startsAt": "2026-12-19T19:00:00Z",
    "imageURL": "https://s1.ticketm.net/dam/a/143/aa443597-c667-4a24-bb44-11a2d25f0143_SOURCE",
    "venue": "O2 Academy Oxford",
-   "source": "ticketmaster"
-  },
-  {
-   "id": "ev-ebd976e40902",
-   "name": "The Australian Pink Floyd",
-   "categories": [
-    "events"
-   ],
-   "latitude": 51.754,
-   "longitude": -1.26035,
-   "summary": "Rock · New Theatre Oxford",
-   "details": "Live at New Theatre Oxford.",
-   "address": "George Street, OX1 2AG",
-   "website": "https://www.ticketmaster.co.uk/the-australian-pink-floyd-oxford-02-12-2026/event/360063839EFC7875",
-   "when": "Wed 2 Dec · 19:00",
-   "startsAt": "2026-12-02T19:00:00Z",
-   "imageURL": "https://s1.ticketm.net/dam/a/f78/562b9581-2e01-4ce9-9d01-a16d3736ff78_SOURCE",
-   "venue": "New Theatre Oxford",
    "source": "ticketmaster"
   },
   {
