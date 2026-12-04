@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T04:57:52Z",
- "count": 18,
+ "updated": "2026-12-04T05:55:07Z",
+ "count": 16,
  "events": [
   {
    "id": "evensong",
@@ -202,24 +202,6 @@
    "source": "ticketmaster"
   },
   {
-   "id": "ev-c54b4ee38b39",
-   "name": "Level 42",
-   "categories": [
-    "events"
-   ],
-   "latitude": 51.754,
-   "longitude": -1.26035,
-   "summary": "Rock · New Theatre Oxford",
-   "details": "Live at New Theatre Oxford.",
-   "address": "George Street, OX1 2AG",
-   "website": "https://www.ticketmaster.co.uk/level-42-oxford-03-12-2026/event/36006454AAF45D36",
-   "when": "Thu 3 Dec · 19:00",
-   "startsAt": "2026-12-03T19:00:00Z",
-   "imageURL": "https://s1.ticketm.net/dam/a/db5/eb32869f-be25-4a91-898f-2ee648976db5_SOURCE",
-   "venue": "New Theatre Oxford",
-   "source": "ticketmaster"
-  },
-  {
    "id": "ev-3704f476dd7b",
    "name": "Live at Christmas: Nina Conti & Fern Brady",
    "categories": [
@@ -272,24 +254,6 @@
    "endsAt": "2027-01-14T20:00:00Z",
    "imageURL": "https://s1.ticketm.net/dam/a/863/b9dd9303-0861-4c21-908a-d735217fd863_SOURCE",
    "venue": "New Theatre Oxford",
-   "source": "ticketmaster"
-  },
-  {
-   "id": "ev-196c079de507",
-   "name": "Skids + Theatre Of Hate",
-   "categories": [
-    "events"
-   ],
-   "latitude": 51.747153,
-   "longitude": -1.235535,
-   "summary": "Rock · The Bullingdon ",
-   "details": "Two era defining artists SKIDS &amp; THEATRE OF HATE come together this autumn for an explosive UK co-headline tour.SKIDSThe Skids formed in 1977 in their hometown of Dunfermline, Scotland by Richard Jobson, Stuart Adamson, Bill Simpson &amp; Tom Kellichan. After releasing an independent single the band were played by John Peel, supported The Clash in concert and then were signed to Virgin Records in 1978. Their first singles were \"Sweet Surburbia\", \"The Saints are Coming\" and \"Into the Valley\" - the latter reaching the UK Top Ten in early 1979.The current Skids line up see's the lineup…",
-   "address": "162 Cowley Road  , OX4 1UE",
-   "website": "https://www.universe.com/events/skids-theatre-of-hate-tickets-MLR0GZ?ref=ticketmaster",
-   "when": "Thu 3 Dec · 19:00",
-   "startsAt": "2026-12-03T19:00:00Z",
-   "imageURL": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-   "venue": "The Bullingdon ",
    "source": "ticketmaster"
   },
   {
