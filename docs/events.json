@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T05:55:07Z",
- "count": 16,
+ "updated": "2026-12-05T14:18:48Z",
+ "count": 15,
  "events": [
   {
    "id": "evensong",
@@ -19,24 +19,6 @@
    "when": "Most evenings — check times",
    "venue": "Christ Church Cathedral",
    "source": "curated"
-  },
-  {
-   "id": "ev-3c9ab7d30279",
-   "name": "EMO FESTIVAL COMES TO OXFORD!",
-   "categories": [
-    "events"
-   ],
-   "latitude": 51.747068,
-   "longitude": -1.235117,
-   "summary": "Rock · O2 Academy Oxford",
-   "details": "Security -- Bag Policy: Large bags including rucksacks are not allowed. There are no facilities to leave large bags or luggage. If you really have to bring a bag -- and it's preferable you don't, please make sure it's small. Only one small bag per person is permitted and it must not be bigger than A4 size. Height: 28.7cm Width: 21cm Depth 15cm",
-   "address": "190 Cowley Road, OX4 1UE",
-   "website": "https://www.ticketmaster.co.uk/emo-festival-comes-to-oxford-oxford-04-12-2026/event/3E0064D1D1C37C08",
-   "when": "Fri 4 Dec · 18:00",
-   "startsAt": "2026-12-04T18:00:00Z",
-   "imageURL": "https://s1.ticketm.net/dam/a/54f/493003db-0d03-4c9e-80fe-b4326c79a54f_SOURCE",
-   "venue": "O2 Academy Oxford",
-   "source": "ticketmaster"
   },
   {
    "id": "ev-e0dd5058800f",
@@ -70,7 +52,7 @@
    "website": "https://www.ticketmaster.co.uk/december-10-oxford-08-12-2026/event/3E006553A6D4378E",
    "when": "Tue 8 Dec · 19:00",
    "startsAt": "2026-12-08T19:00:00Z",
-   "imageURL": "https://s1.ticketm.net/dam/a/b9f/b0822ab8-bb34-4bcd-a630-4fdf510e3b9f_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "imageURL": "https://s1.ticketm.net/dam/a/a7e/952805dc-7c49-42f0-8e27-70cacd0b4a7e_TABLET_LANDSCAPE_LARGE_16_9.jpg",
    "venue": "O2 Academy Oxford",
    "source": "ticketmaster"
   },
@@ -202,21 +184,21 @@
    "source": "ticketmaster"
   },
   {
-   "id": "ev-3704f476dd7b",
-   "name": "Live at Christmas: Nina Conti & Fern Brady",
+   "id": "ev-9031db06ff4a",
+   "name": "The Chris Stapleton Experience",
    "categories": [
     "events"
    ],
-   "latitude": 51.754,
-   "longitude": -1.26035,
-   "summary": "Comedy · New Theatre Oxford",
-   "details": "Live at New Theatre Oxford.",
-   "address": "George Street, OX1 2AG",
-   "website": "https://www.ticketmaster.co.uk/live-at-christmas-nina-conti-fern-oxford-04-12-2026/event/360064C232F46FD9",
-   "when": "Fri 4 Dec · 19:30",
-   "startsAt": "2026-12-04T19:30:00Z",
-   "imageURL": "https://s1.ticketm.net/dam/a/a07/736ee1ba-52d2-4259-9a7f-22a6952cfa07_SOURCE",
-   "venue": "New Theatre Oxford",
+   "latitude": 51.747068,
+   "longitude": -1.235117,
+   "summary": "O2 Academy Oxford",
+   "details": "Celebrate the Music of Chris Stapleton with The Chris Stapleton Experience. Experience the soulful storytelling and powerful vocals that define Chris Stapleton's music, brought to life by a full live band. This tribute captures the essence of Stapleton's artistry, delivering heartfelt renditions of his greatest hits featuring classics like Tennessee Whiskey, Broken Halos, and Starting Over. Don't miss this exceptional evening celebrating the music of a modern country legend. Security - Bag Policy: Large bags including rucksacks are not allowed. There are no facilities to leave large bags or…",
+   "address": "190 Cowley Road, OX4 1UE",
+   "website": "https://www.ticketmaster.co.uk/the-chris-stapleton-experience-oxford-16-01-2027/event/3E0064D8BF485B73",
+   "when": "Sat 16 Jan · 18:30",
+   "startsAt": "2027-01-16T18:30:00Z",
+   "imageURL": "https://s1.ticketm.net/dam/a/607/3417c493-a523-4f79-99fd-8b54fee3f607_SOURCE",
+   "venue": "O2 Academy Oxford",
    "source": "ticketmaster"
   },
   {
