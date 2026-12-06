@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T14:18:48Z",
+ "updated": "2026-12-06T14:22:45Z",
  "count": 15,
  "events": [
   {
@@ -19,24 +19,6 @@
    "when": "Most evenings — check times",
    "venue": "Christ Church Cathedral",
    "source": "curated"
-  },
-  {
-   "id": "ev-e0dd5058800f",
-   "name": "The Wildhearts",
-   "categories": [
-    "events"
-   ],
-   "latitude": 51.747068,
-   "longitude": -1.235117,
-   "summary": "Rock · O2 Academy Oxford",
-   "details": "Few bands deliver rock ?n? roll chaos with the consistency, heart and sheer melodic punch of The Wildhearts, with this show being the first time the band has played in Oxford in over twenty years! Led by the indefatigable Ginger Wildheart, the band remain a force of nature: riffs stacked like tower blocks, choruses built to be shouted back, and that unmistakable fusion of punk energy, metal bite and power pop sparkle that no one else has ever quite replicated. Security - Bag Policy: Large bags including rucksacks are not allowed. There are no facilities to leave large bags or luggage. If you…",
-   "address": "190 Cowley Road, OX4 1UE",
-   "website": "https://www.ticketmaster.co.uk/the-wildhearts-oxford-05-12-2026/event/3E006528E7364B74",
-   "when": "Sat 5 Dec · 18:30",
-   "startsAt": "2026-12-05T18:30:00Z",
-   "imageURL": "https://s1.ticketm.net/dam/c/fbc/b293c0ad-c904-4215-bc59-8d7f2414dfbc_106141_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-   "venue": "O2 Academy Oxford",
-   "source": "ticketmaster"
   },
   {
    "id": "ev-5346d1b43f57",
@@ -198,6 +180,24 @@
    "when": "Sat 16 Jan · 18:30",
    "startsAt": "2027-01-16T18:30:00Z",
    "imageURL": "https://s1.ticketm.net/dam/a/607/3417c493-a523-4f79-99fd-8b54fee3f607_SOURCE",
+   "venue": "O2 Academy Oxford",
+   "source": "ticketmaster"
+  },
+  {
+   "id": "ev-857d4e89c679",
+   "name": "The Eminem Experience in Oxford",
+   "categories": [
+    "events"
+   ],
+   "latitude": 51.747068,
+   "longitude": -1.235117,
+   "summary": "Hip-Hop/Rap · O2 Academy Oxford",
+   "details": "An explosive live tribute to one of hip-hop's most iconic artists! Get ready for a high-octane celebration of Eminem's legendary music as The Eminem Experience brings his greatest hits to life like never before. This immersive production blends the raw intensity of live hip-hop with next-level musical craftsmanship for a night fans will never forget. A unique LIVE Performance of Eminem's Greatest hits - from Lose Yourself and The Real Slim Shady to fan favourites and deep classics! This is a full-scale hip-hop experience. Please note this is a tribute show! and is performed by our in-house…",
+   "address": "190 Cowley Road, OX4 1UE",
+   "website": "https://www.ticketmaster.co.uk/the-eminem-experience-in-oxford-oxford-23-01-2027/event/3E0064CFDEFA3E9B",
+   "when": "Sat 23 Jan · 19:00",
+   "startsAt": "2027-01-23T19:00:00Z",
+   "imageURL": "https://s1.ticketm.net/dam/c/80b/f3cd8d24-c3ae-4fa0-b4bc-1ba99f9b380b_106091_TABLET_LANDSCAPE_LARGE_16_9.jpg",
    "venue": "O2 Academy Oxford",
    "source": "ticketmaster"
   },
