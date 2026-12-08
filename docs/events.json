@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T16:56:30Z",
- "count": 15,
+ "updated": "2026-12-08T16:39:04Z",
+ "count": 14,
  "events": [
   {
    "id": "evensong",
@@ -236,24 +236,6 @@
    "endsAt": "2027-01-14T20:00:00Z",
    "imageURL": "https://s1.ticketm.net/dam/a/863/b9dd9303-0861-4c21-908a-d735217fd863_SOURCE",
    "venue": "New Theatre Oxford",
-   "source": "ticketmaster"
-  },
-  {
-   "id": "ev-0d29c86c2cc5",
-   "name": "Big Special",
-   "categories": [
-    "events"
-   ],
-   "latitude": 51.747153,
-   "longitude": -1.235535,
-   "summary": "Rock · The Bullingdon ",
-   "details": "Supporting acts: - The Hotel Joy - Bradley Taylor",
-   "address": "162 Cowley Road  , OX4 1UE",
-   "website": "https://www.ticketmaster.co.uk/big-special-oxford-08-12-2026/event/1F0064C4E957B84E",
-   "when": "Tue 8 Dec · 19:00",
-   "startsAt": "2026-12-08T19:00:00Z",
-   "imageURL": "https://s1.ticketm.net/dam/a/de6/8d25248c-fe38-4cba-8cf3-63f37f852de6_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-   "venue": "The Bullingdon ",
    "source": "ticketmaster"
   },
   {
