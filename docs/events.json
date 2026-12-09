@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T16:39:04Z",
- "count": 14,
+ "updated": "2026-12-09T18:55:36Z",
+ "count": 15,
  "events": [
   {
    "id": "evensong",
@@ -19,24 +19,6 @@
    "when": "Most evenings — check times",
    "venue": "Christ Church Cathedral",
    "source": "curated"
-  },
-  {
-   "id": "ev-5346d1b43f57",
-   "name": "December 10",
-   "categories": [
-    "events"
-   ],
-   "latitude": 51.747068,
-   "longitude": -1.235117,
-   "summary": "Pop · O2 Academy Oxford",
-   "details": "Security - Bag Policy: Large bags including rucksacks are not allowed. There are no facilities to leave large bags or luggage. If you really have to bring a bag - and it's preferable you don't, please make sure it's small. Only one small bag per person is permitted and it must not be bigger than A4 size. Height: 28.7cm Width: 21cm Depth: 15cm",
-   "address": "190 Cowley Road, OX4 1UE",
-   "website": "https://www.ticketmaster.co.uk/december-10-oxford-08-12-2026/event/3E006553A6D4378E",
-   "when": "Tue 8 Dec · 19:00",
-   "startsAt": "2026-12-08T19:00:00Z",
-   "imageURL": "https://s1.ticketm.net/dam/a/a7e/952805dc-7c49-42f0-8e27-70cacd0b4a7e_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-   "venue": "O2 Academy Oxford",
-   "source": "ticketmaster"
   },
   {
    "id": "ev-d9c5230d4ec6",
@@ -202,6 +184,24 @@
    "source": "ticketmaster"
   },
   {
+   "id": "ev-a761f4e88741",
+   "name": "Alestorm",
+   "categories": [
+    "events"
+   ],
+   "latitude": 51.747068,
+   "longitude": -1.235117,
+   "summary": "Metal · O2 Academy Oxford",
+   "details": "Security - Bag Policy: Large bags including rucksacks are not allowed. There are no facilities to leave large bags or luggage. If you really have to bring a bag - and it's preferable you don't, please make sure it's small. Only one small bag per person is permitted and it must not be bigger than A4 size. Height: 28.7cm Width: 21cm Depth 15cm",
+   "address": "190 Cowley Road, OX4 1UE",
+   "website": "https://www.ticketmaster.co.uk/alestorm-oxford-29-01-2027/event/3E0064F4F15C289F",
+   "when": "Fri 29 Jan · 18:30",
+   "startsAt": "2027-01-29T18:30:00Z",
+   "imageURL": "https://s1.ticketm.net/dam/a/4ed/d4b19f39-87f4-4a7e-b99f-83196102d4ed_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "venue": "O2 Academy Oxford",
+   "source": "ticketmaster"
+  },
+  {
    "id": "ev-bc7d9779d740",
    "name": "Anton Du Beke: Anton at Christmas",
    "categories": [
@@ -254,6 +254,24 @@
    "startsAt": "2027-01-21T19:15:00Z",
    "imageURL": "https://s1.ticketm.net/dam/a/8e2/d89cf940-721b-4281-a1ce-4708d02578e2_SOURCE",
    "venue": "Glee Club Oxford",
+   "source": "ticketmaster"
+  },
+  {
+   "id": "ev-0d29c86c2cc5",
+   "name": "Big Special",
+   "categories": [
+    "events"
+   ],
+   "latitude": 51.747153,
+   "longitude": -1.235535,
+   "summary": "Rock · The Bullingdon ",
+   "details": "Live at The Bullingdon .",
+   "address": "162 Cowley Road  , OX4 1UE",
+   "website": "https://www.ticketmaster.co.uk/big-special-oxford-28-01-2027/event/1F0064C4E957B84E",
+   "when": "Thu 28 Jan · 19:00",
+   "startsAt": "2027-01-28T19:00:00Z",
+   "imageURL": "https://s1.ticketm.net/dam/a/de6/8d25248c-fe38-4cba-8cf3-63f37f852de6_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "venue": "The Bullingdon ",
    "source": "ticketmaster"
   }
  ]
