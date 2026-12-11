@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T20:50:17Z",
+ "updated": "2026-12-11T21:55:50Z",
  "count": 15,
  "events": [
   {
@@ -19,24 +19,6 @@
    "when": "Most evenings — check times",
    "venue": "Christ Church Cathedral",
    "source": "curated"
-  },
-  {
-   "id": "ev-d9c5230d4ec6",
-   "name": "Craig Charles Funk & Soul House Party",
-   "categories": [
-    "events"
-   ],
-   "latitude": 51.747068,
-   "longitude": -1.235117,
-   "summary": "Rock · O2 Academy Oxford",
-   "details": "Security - Bag Policy: Large bags including rucksacks are not allowed. There are no facilities to leave large bags or luggage. If you really have to bring a bag - and it's preferable you don't, please make sure it's small. Only one small bag per person is permitted and it must not be bigger than A4 size. Height: 28.7cm Width: 21cm Depth 15cm",
-   "address": "190 Cowley Road, OX4 1UE",
-   "website": "https://www.ticketmaster.co.uk/craig-charles-funk-soul-house-party-oxford-11-12-2026/event/3E00648ECB505D90",
-   "when": "Fri 11 Dec · 19:00",
-   "startsAt": "2026-12-11T19:00:00Z",
-   "imageURL": "https://s1.ticketm.net/dam/a/3a2/077a0d9c-4ce8-457f-b080-285518a923a2_SOURCE",
-   "venue": "O2 Academy Oxford",
-   "source": "ticketmaster"
   },
   {
    "id": "ev-a786a73cfec2",
@@ -202,21 +184,21 @@
    "source": "ticketmaster"
   },
   {
-   "id": "ev-bc7d9779d740",
-   "name": "Anton Du Beke: Anton at Christmas",
+   "id": "ev-99900d8622a9",
+   "name": "Fat Dog",
    "categories": [
     "events"
    ],
-   "latitude": 51.754,
-   "longitude": -1.26035,
-   "summary": "Dance · New Theatre Oxford",
-   "details": "Live at New Theatre Oxford.",
-   "address": "George Street, OX1 2AG",
-   "website": "https://www.ticketmaster.co.uk/anton-du-beke-anton-at-christmas-oxford-11-12-2026/event/3600651E103190FD",
-   "when": "Fri 11 Dec · 19:30",
-   "startsAt": "2026-12-11T19:30:00Z",
-   "imageURL": "https://s1.ticketm.net/dam/a/745/654e4254-a449-46d9-8a2c-10cee3075745_SOURCE",
-   "venue": "New Theatre Oxford",
+   "latitude": 51.747068,
+   "longitude": -1.235117,
+   "summary": "Rock · O2 Academy Oxford",
+   "details": "Security - Bag Policy: Large bags including rucksacks are not allowed. There are no facilities to leave large bags or luggage. If you really have to bring a bag - and it's preferable you don't, please make sure it's small. Only one small bag per person is permitted and it must not be bigger than A4 size. Height: 28.7cm Width: 21cm Depth 15cm",
+   "address": "190 Cowley Road, OX4 1UE",
+   "website": "https://www.ticketmaster.co.uk/fat-dog-oxford-30-01-2027/event/3E006529C2EF44E9",
+   "when": "Sat 30 Jan · 18:30",
+   "startsAt": "2027-01-30T18:30:00Z",
+   "imageURL": "https://s1.ticketm.net/dam/c/f50/96fa13be-e395-429b-8558-a51bb9054f50_105951_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "venue": "O2 Academy Oxford",
    "source": "ticketmaster"
   },
   {
@@ -235,6 +217,24 @@
    "startsAt": "2027-01-13T20:00:00Z",
    "endsAt": "2027-01-14T20:00:00Z",
    "imageURL": "https://s1.ticketm.net/dam/a/863/b9dd9303-0861-4c21-908a-d735217fd863_SOURCE",
+   "venue": "New Theatre Oxford",
+   "source": "ticketmaster"
+  },
+  {
+   "id": "ev-614ef3b41cf4",
+   "name": "Romesh Ranganathan Will Change Your Life",
+   "categories": [
+    "events"
+   ],
+   "latitude": 51.754,
+   "longitude": -1.26035,
+   "summary": "Comedy · New Theatre Oxford",
+   "details": "Live at New Theatre Oxford.",
+   "address": "George Street, OX1 2AG",
+   "website": "https://www.ticketmaster.co.uk/romesh-ranganathan-will-change-your-life-oxford-09-02-2027/event/360064789D754A06",
+   "when": "Tue 9 Feb · 20:00",
+   "startsAt": "2027-02-09T20:00:00Z",
+   "imageURL": "https://s1.ticketm.net/dam/a/fa4/084763fc-8904-4f14-b372-488c92733fa4_SOURCE",
    "venue": "New Theatre Oxford",
    "source": "ticketmaster"
   },
