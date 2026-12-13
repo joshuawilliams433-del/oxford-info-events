@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:42:02Z",
+ "updated": "2026-12-13T19:54:08Z",
  "count": 15,
  "events": [
   {
@@ -19,24 +19,6 @@
    "when": "Most evenings — check times",
    "venue": "Christ Church Cathedral",
    "source": "curated"
-  },
-  {
-   "id": "ev-063fa1c03626",
-   "name": "Greg Davies - Full Fat Legend",
-   "categories": [
-    "events"
-   ],
-   "latitude": 51.754,
-   "longitude": -1.26035,
-   "summary": "Comedy · New Theatre Oxford",
-   "details": "START: 19:30",
-   "address": "George Street, OX1 2AG",
-   "website": "https://www.ticketmaster.co.uk/greg-davies-full-fat-legend-oxford-13-12-2026/event/36006385CABFA231",
-   "when": "Sun 13 Dec · 19:30",
-   "startsAt": "2026-12-13T19:30:00Z",
-   "imageURL": "https://s1.ticketm.net/dam/a/31c/955b427d-658e-40fc-8ec3-69adb7a0a31c_SOURCE",
-   "venue": "New Theatre Oxford",
-   "source": "ticketmaster"
   },
   {
    "id": "ev-3e5c93ec5b55",
@@ -235,6 +217,24 @@
    "startsAt": "2027-02-09T20:00:00Z",
    "endsAt": "2027-02-10T20:00:00Z",
    "imageURL": "https://s1.ticketm.net/dam/a/fa4/084763fc-8904-4f14-b372-488c92733fa4_SOURCE",
+   "venue": "New Theatre Oxford",
+   "source": "ticketmaster"
+  },
+  {
+   "id": "ev-857b9d1bae46",
+   "name": "Emeli Sandé - Celebrating 15 Years of 'Our Version of Events'",
+   "categories": [
+    "events"
+   ],
+   "latitude": 51.754,
+   "longitude": -1.26035,
+   "summary": "R&B · New Theatre Oxford",
+   "details": "Live at New Theatre Oxford.",
+   "address": "George Street, OX1 2AG",
+   "website": "https://www.ticketmaster.co.uk/emeli-sande-celebrating-15-years-of-oxford-11-02-2027/event/36006521362DDC9E",
+   "when": "Thu 11 Feb · 19:00",
+   "startsAt": "2027-02-11T19:00:00Z",
+   "imageURL": "https://s1.ticketm.net/dam/a/6e8/6cf188d4-5904-4956-827b-81546471a6e8_TABLET_LANDSCAPE_LARGE_16_9.jpg",
    "venue": "New Theatre Oxford",
    "source": "ticketmaster"
   },
