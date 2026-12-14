@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13T19:54:08Z",
- "count": 15,
+ "updated": "2026-12-14T22:30:07Z",
+ "count": 17,
  "events": [
   {
    "id": "evensong",
@@ -239,6 +239,24 @@
    "source": "ticketmaster"
   },
   {
+   "id": "ev-30e33074664a",
+   "name": "Alan Carr: Have I Said Too Much?",
+   "categories": [
+    "events"
+   ],
+   "latitude": 51.754,
+   "longitude": -1.26035,
+   "summary": "Comedy · New Theatre Oxford",
+   "details": "Live at New Theatre Oxford.",
+   "address": "George Street, OX1 2AG",
+   "website": "https://www.ticketmaster.co.uk/alan-carr-have-i-said-too-oxford-12-02-2027/event/36006383DF5FC505",
+   "when": "Fri 12 Feb · 19:30",
+   "startsAt": "2027-02-12T19:30:00Z",
+   "imageURL": "https://s1.ticketm.net/dam/a/e93/e7f25bb6-2437-4b1e-b610-e9d0e4775e93_SOURCE",
+   "venue": "New Theatre Oxford",
+   "source": "ticketmaster"
+  },
+  {
    "id": "ev-825b60b22718",
    "name": "Josh Pugh: Ha Ha Yeah Sound",
    "categories": [
@@ -253,6 +271,24 @@
    "when": "Thu 21 Jan · 19:15",
    "startsAt": "2027-01-21T19:15:00Z",
    "imageURL": "https://s1.ticketm.net/dam/a/8e2/d89cf940-721b-4281-a1ce-4708d02578e2_SOURCE",
+   "venue": "Glee Club Oxford",
+   "source": "ticketmaster"
+  },
+  {
+   "id": "ev-6a346be09e8a",
+   "name": "Chloe Petts: Call Me by My Surname",
+   "categories": [
+    "events"
+   ],
+   "latitude": 51.753229,
+   "longitude": -1.266159,
+   "summary": "Comedy · Glee Club Oxford",
+   "details": "All wheelchair/accessibility tickets and PA comps are to be booked directly with The Glee Club box office and all queries should be forwarded to access@glee.co.uk before placing a booking. DOORS: 18:45 LAST ENTRY: 19:15 START: 19:30 FINISH: 21:20",
+   "address": "The Bullingdon 162 Cowley Rd, OX4 1UE",
+   "website": "https://www.ticketmaster.co.uk/chloe-petts-call-me-by-my-oxford-12-02-2027/event/1F00653DA35B2E0B",
+   "when": "Fri 12 Feb · 19:30",
+   "startsAt": "2027-02-12T19:30:00Z",
+   "imageURL": "https://s1.ticketm.net/dam/a/b0b/e57feacc-fcb0-4721-b769-0711a22d1b0b_SOURCE",
    "venue": "Glee Club Oxford",
    "source": "ticketmaster"
   },

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T21:56:23Z",
+ "updated": "2026-12-14T22:30:51Z",
  "count": 578,
  "places": [
   {
@@ -1696,7 +1696,7 @@
    "summary": "Chinese takeaway · Oxford Road",
    "details": "Takeaway · Vegetarian options",
    "address": "131 Oxford Road, OX4 2ES",
-   "hours": "Su-Mo,We-Th 17:00-22:00; Fr-Sa 17:00-22:30; BH 17:00-22:00",
+   "hours": "Su-Mo,We-Th 17:00-22:00; Fr-Sa 17:00-22:30; PH 17:00-22:00",
    "website": "https://www.chinakitchenoxford.uk/",
    "phone": "+44 1865 775833",
    "kind": "fast_food",
@@ -7955,7 +7955,7 @@
    "summary": "Lebanese takeaway · Avenue 4",
    "details": "Vegetarian, Halal options",
    "address": "121 Avenue 4, OX1 3DZ",
-   "hours": "Mo-Sa 08:30-17:00; Su 10:00-17:00; BH 10:00-17:00",
+   "hours": "Mo-Sa 08:30-17:00; Su 10:00-17:00; PH 10:00-17:00",
    "website": "https://oxford-coveredmarket.co.uk/traders/rozana/",
    "phone": "+44 7476 874423",
    "kind": "fast_food",
