@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14T22:30:51Z",
- "count": 578,
+ "updated": "2026-12-16T01:07:44Z",
+ "count": 580,
  "places": [
   {
    "id": "osm-n231413379",
@@ -849,6 +849,25 @@
    "hours": "Mo,Su off; Tu,We,Fr 17:00-23:00; Th 18:00-23:00; Sa 12:00-23:00",
    "kind": "bar",
    "chain": false,
+   "source": "osm"
+  },
+  {
+   "id": "osm-n3321532750",
+   "name": "Black Sheep Coffee",
+   "categories": [
+    "food"
+   ],
+   "latitude": 51.753691,
+   "longitude": -1.261155,
+   "summary": "Coffee café · George Street",
+   "details": "Takeaway · Wheelchair accessible",
+   "address": "36 George Street",
+   "hours": "Mo-Sa 06:30-20:00, Su 07:00-18:00",
+   "kind": "cafe",
+   "cuisines": [
+    "coffee_shop"
+   ],
+   "chain": true,
    "source": "osm"
   },
   {
@@ -6621,6 +6640,22 @@
    "cuisines": [
     "british"
    ],
+   "chain": false,
+   "source": "osm"
+  },
+  {
+   "id": "osm-n14491953722",
+   "name": "Oxbrew",
+   "categories": [
+    "food"
+   ],
+   "latitude": 51.747102,
+   "longitude": -1.271696,
+   "summary": "Pub · Osney Mead",
+   "details": "Pub · Osney Mead",
+   "address": "Osney Mead, OX2 0ES",
+   "hours": "Th-Fr 16:00-23:00, Sa 12:00-23:00, Su 12:00-20:00",
+   "kind": "pub",
    "chain": false,
    "source": "osm"
   },

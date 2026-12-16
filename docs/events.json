@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T22:30:07Z",
+ "updated": "2026-12-16T01:07:03Z",
  "count": 17,
  "events": [
   {
@@ -19,24 +19,6 @@
    "when": "Most evenings — check times",
    "venue": "Christ Church Cathedral",
    "source": "curated"
-  },
-  {
-   "id": "ev-3e5c93ec5b55",
-   "name": "Ghostface Killah",
-   "categories": [
-    "events"
-   ],
-   "latitude": 51.747068,
-   "longitude": -1.235117,
-   "summary": "Hip-Hop/Rap · O2 Academy Oxford",
-   "details": "Security - Bag Policy: Large bags including rucksacks are not allowed. There are no facilities to leave large bags or luggage. If you really have to bring a bag - and it's preferable you don't, please make sure it's small. Only one small bag per person is permitted and it must not be bigger than A4 size. Height: 28.7cm Width: 21cm Depth 15cm",
-   "address": "190 Cowley Road, OX4 1UE",
-   "website": "https://www.ticketmaster.co.uk/ghostface-killah-oxford-15-12-2026/event/3E00653CBA3253FF",
-   "when": "Tue 15 Dec · 19:00",
-   "startsAt": "2026-12-15T19:00:00Z",
-   "imageURL": "https://s1.ticketm.net/dam/a/270/0b11572c-e377-4caf-96dd-51b83b6c6270_SOURCE",
-   "venue": "O2 Academy Oxford",
-   "source": "ticketmaster"
   },
   {
    "id": "ev-1de4cf64a154",
@@ -183,6 +165,24 @@
    "source": "ticketmaster"
   },
   {
+   "id": "ev-eb16e0f93356",
+   "name": "4am Kru",
+   "categories": [
+    "events"
+   ],
+   "latitude": 51.747068,
+   "longitude": -1.235117,
+   "summary": "Dance/Electronic · O2 Academy Oxford",
+   "details": "Security - Bag Policy: Large bags including rucksacks are not allowed. There are no facilities to leave large bags or luggage. If you really have to bring a bag - and it's preferable you don't, please make sure it's small. Only one small bag per person is permitted and it must not be bigger than A4 size. Height: 28.7cm Width: 21cm Depth 15cm",
+   "address": "190 Cowley Road, OX4 1UE",
+   "website": "https://www.ticketmaster.co.uk/4am-kru-oxford-12-02-2027/event/3E006550DFDF7BD0",
+   "when": "Fri 12 Feb · 18:30",
+   "startsAt": "2027-02-12T18:30:00Z",
+   "imageURL": "https://s1.ticketm.net/dam/a/bda/d244d7b2-fb97-4b0e-b10d-344af7553bda_SOURCE",
+   "venue": "O2 Academy Oxford",
+   "source": "ticketmaster"
+  },
+  {
    "id": "ev-63af0f5bf1f2",
    "name": "Joanne McNally: Pinotphile",
    "categories": [
@@ -252,6 +252,7 @@
    "website": "https://www.ticketmaster.co.uk/alan-carr-have-i-said-too-oxford-12-02-2027/event/36006383DF5FC505",
    "when": "Fri 12 Feb · 19:30",
    "startsAt": "2027-02-12T19:30:00Z",
+   "endsAt": "2027-02-13T19:30:00Z",
    "imageURL": "https://s1.ticketm.net/dam/a/e93/e7f25bb6-2437-4b1e-b610-e9d0e4775e93_SOURCE",
    "venue": "New Theatre Oxford",
    "source": "ticketmaster"
