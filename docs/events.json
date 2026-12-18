@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T11:38:43Z",
- "count": 17,
+ "updated": "2026-12-18T11:16:15Z",
+ "count": 18,
  "events": [
   {
    "id": "evensong",
@@ -254,6 +254,24 @@
    "startsAt": "2027-02-12T19:30:00Z",
    "endsAt": "2027-02-13T19:30:00Z",
    "imageURL": "https://s1.ticketm.net/dam/a/e93/e7f25bb6-2437-4b1e-b610-e9d0e4775e93_SOURCE",
+   "venue": "New Theatre Oxford",
+   "source": "ticketmaster"
+  },
+  {
+   "id": "ev-b9709f55118f",
+   "name": "Trainspotting The Musical",
+   "categories": [
+    "events"
+   ],
+   "latitude": 51.754,
+   "longitude": -1.26035,
+   "summary": "Theatre · New Theatre Oxford",
+   "details": "Live at New Theatre Oxford.",
+   "address": "George Street, OX1 2AG",
+   "website": "https://theatre.ticketmaster.co.uk/book/1J2ZW-trainspotting-the-musical/#perf=1J2ZW-2&date=2027-02-15&time=7.30PM",
+   "when": "Mon 15 Feb · 19:30",
+   "startsAt": "2027-02-15T19:30:00Z",
+   "imageURL": "https://s1.ticketm.net/dam/a/39c/5f0a8de7-00b5-4a6a-bbb8-fed32018539c_SOURCE",
    "venue": "New Theatre Oxford",
    "source": "ticketmaster"
   },

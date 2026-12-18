@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T01:07:44Z",
- "count": 580,
+ "updated": "2026-12-18T11:16:57Z",
+ "count": 579,
  "places": [
   {
    "id": "osm-n231413379",
@@ -3486,27 +3486,6 @@
     "sandwich"
    ],
    "chain": false,
-   "source": "osm"
-  },
-  {
-   "id": "osm-n3321532720",
-   "name": "Greggs",
-   "categories": [
-    "food"
-   ],
-   "latitude": 51.752246,
-   "longitude": -1.258073,
-   "summary": "Sandwiches takeaway · Cornmarket Street",
-   "details": "Takeaway",
-   "address": "59-61 Cornmarket Street, OX1 3HB",
-   "hours": "Mo-Sa 06:00-21:00; Su 07:30-18:30",
-   "website": "https://www.greggs.com/shops/oxford/59-61-cornmarket-street/5443",
-   "kind": "fast_food",
-   "cuisines": [
-    "sandwich",
-    "bakery"
-   ],
-   "chain": true,
    "source": "osm"
   },
   {
