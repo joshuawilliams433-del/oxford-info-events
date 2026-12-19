@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T11:16:15Z",
+ "updated": "2026-12-19T10:44:17Z",
  "count": 18,
  "events": [
   {
@@ -19,24 +19,6 @@
    "when": "Most evenings — check times",
    "venue": "Christ Church Cathedral",
    "source": "curated"
-  },
-  {
-   "id": "ev-1de4cf64a154",
-   "name": "Ogrepalooza with the Ogretones: the Uk's #1 Shrek Tribute Band",
-   "categories": [
-    "events"
-   ],
-   "latitude": 51.747068,
-   "longitude": -1.235117,
-   "summary": "O2 Academy Oxford",
-   "details": "Security -- Bag Policy: Large bags including rucksacks are not allowed. There are no facilities to leave large bags or luggage. If you really have to bring a bag -- and it's preferable you don't, please make sure it's small. Only one small bag per person is permitted and it must not be bigger than A4 size. Height: 28.7cm Width: 21cm Depth 15cm",
-   "address": "190 Cowley Road, OX4 1UE",
-   "website": "https://www.ticketmaster.co.uk/ogrepalooza-with-the-ogretones-the-uks-oxford-18-12-2026/event/3E0064AEC6193556",
-   "when": "Fri 18 Dec · 18:30",
-   "startsAt": "2026-12-18T18:30:00Z",
-   "imageURL": "https://s1.ticketm.net/dam/c/ab4/6367448e-7474-4650-bd2d-02a8f7166ab4_106161_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-   "venue": "O2 Academy Oxford",
-   "source": "ticketmaster"
   },
   {
    "id": "ev-24dd13b17486",
@@ -122,8 +104,8 @@
    "details": "Security - Bag Policy: Large bags including rucksacks are not allowed. There are no facilities to leave large bags or luggage. If you really have to bring a bag - and it's preferable you don't, please make sure it's small. Only one small bag per person is permitted and it must not be bigger than A4 size. Height: 28.7cm Width: 21cm Depth 15cm",
    "address": "190 Cowley Road, OX4 1UE",
    "website": "https://www.ticketmaster.co.uk/alestorm-oxford-29-01-2027/event/3E0064F4F15C289F",
-   "when": "Fri 29 Jan · 18:30",
-   "startsAt": "2027-01-29T18:30:00Z",
+   "when": "Fri 29 Jan · 17:30",
+   "startsAt": "2027-01-29T17:30:00Z",
    "imageURL": "https://s1.ticketm.net/dam/a/4ed/d4b19f39-87f4-4a7e-b99f-83196102d4ed_TABLET_LANDSCAPE_LARGE_16_9.jpg",
    "venue": "O2 Academy Oxford",
    "source": "ticketmaster"
@@ -179,6 +161,24 @@
    "when": "Sat 6 Feb · 18:30",
    "startsAt": "2027-02-06T18:30:00Z",
    "imageURL": "https://s1.ticketm.net/dam/a/1b6/73173ab3-ae62-4269-bb61-75c7c06881b6_SOURCE",
+   "venue": "O2 Academy Oxford",
+   "source": "ticketmaster"
+  },
+  {
+   "id": "ev-eb16e0f93356",
+   "name": "4am Kru",
+   "categories": [
+    "events"
+   ],
+   "latitude": 51.747068,
+   "longitude": -1.235117,
+   "summary": "Dance/Electronic · O2 Academy Oxford",
+   "details": "Security - Bag Policy: Large bags including rucksacks are not allowed. There are no facilities to leave large bags or luggage. If you really have to bring a bag - and it's preferable you don't, please make sure it's small. Only one small bag per person is permitted and it must not be bigger than A4 size. Height: 28.7cm Width: 21cm Depth 15cm",
+   "address": "190 Cowley Road, OX4 1UE",
+   "website": "https://www.ticketmaster.co.uk/4am-kru-oxford-12-02-2027/event/3E006550DFDF7BD0",
+   "when": "Fri 12 Feb · 18:30",
+   "startsAt": "2027-02-12T18:30:00Z",
+   "imageURL": "https://s1.ticketm.net/dam/a/bda/d244d7b2-fb97-4b0e-b10d-344af7553bda_SOURCE",
    "venue": "O2 Academy Oxford",
    "source": "ticketmaster"
   },
@@ -271,6 +271,7 @@
    "website": "https://theatre.ticketmaster.co.uk/book/1J2ZW-trainspotting-the-musical/#perf=1J2ZW-2&date=2027-02-15&time=7.30PM",
    "when": "Mon 15 Feb · 19:30",
    "startsAt": "2027-02-15T19:30:00Z",
+   "endsAt": "2027-02-16T19:30:00Z",
    "imageURL": "https://s1.ticketm.net/dam/a/39c/5f0a8de7-00b5-4a6a-bbb8-fed32018539c_SOURCE",
    "venue": "New Theatre Oxford",
    "source": "ticketmaster"
