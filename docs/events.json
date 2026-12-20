@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T10:44:17Z",
- "count": 18,
+ "updated": "2026-12-20T10:47:26Z",
+ "count": 17,
  "events": [
   {
    "id": "evensong",
@@ -19,42 +19,6 @@
    "when": "Most evenings — check times",
    "venue": "Christ Church Cathedral",
    "source": "curated"
-  },
-  {
-   "id": "ev-24dd13b17486",
-   "name": "The Music of The Lord of The Rings. Tribute to Howard Shore by candlelight",
-   "categories": [
-    "events"
-   ],
-   "latitude": 51.754869,
-   "longitude": -1.24977,
-   "summary": "Classical · Holywell Music Room",
-   "details": "Join us at the iconic Holywell Music Room, in the heart of Oxford, for ’Our precious concert’ – one of our most beloved and best-selling programmes! Experience the majestic and timeless music of the legendary Lord of the Rings films in a breathtaking concert that will transport audiences straight into the heart of Tolkien’s universe. Howard Shore’s iconic soundtrack has captivated millions worldwide, and now, we bring it to Oxford! Performed by the modern orchestra Mystery Ensemble, this magical evening will transport you instantly into the heart of Tolkien’s universe, where elves, hobbits,…",
-   "address": "Holywell St, OX13SE",
-   "website": "https://www.universe.com/events/the-music-of-the-lord-of-the-rings-tribute-to-howard-shore-by-candlelight-tickets-TG3Q58?ref=ticketmaster",
-   "when": "Sat 19 Dec · 18:00",
-   "startsAt": "2026-12-19T18:00:00Z",
-   "imageURL": "https://s1.ticketm.net/dam/c/f7b/ef64d601-8740-43cd-86ea-ed9b392e4f7b_105961_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-   "venue": "Holywell Music Room",
-   "source": "ticketmaster"
-  },
-  {
-   "id": "ev-a5ce4c2124bd",
-   "name": "The Smyths (Tribute to The Smiths)",
-   "categories": [
-    "events"
-   ],
-   "latitude": 51.747068,
-   "longitude": -1.235117,
-   "summary": "O2 Academy Oxford",
-   "details": "Security - Bag Policy: Large bags including rucksacks are not allowed. There are no facilities to leave large bags or luggage. If you really have to bring a bag - and it's preferable you don't, please make sure it's small. Only one small bag per person is permitted and it must not be bigger than A4 size. Height: 28.7cm Width: 21cm Depth: 15cm",
-   "address": "190 Cowley Road, OX4 1UE",
-   "website": "https://www.ticketmaster.co.uk/the-smyths-tribute-to-the-smiths-oxford-19-12-2026/event/3E00642F2EC59CD5",
-   "when": "Sat 19 Dec · 19:00",
-   "startsAt": "2026-12-19T19:00:00Z",
-   "imageURL": "https://s1.ticketm.net/dam/a/143/aa443597-c667-4a24-bb44-11a2d25f0143_SOURCE",
-   "venue": "O2 Academy Oxford",
-   "source": "ticketmaster"
   },
   {
    "id": "ev-9031db06ff4a",
@@ -183,6 +147,24 @@
    "source": "ticketmaster"
   },
   {
+   "id": "ev-c7b502e8dcd3",
+   "name": "Fell Out Boy + Black Charade + L1nkn P4rk + Stiff Bizkit",
+   "categories": [
+    "events"
+   ],
+   "latitude": 51.747068,
+   "longitude": -1.235117,
+   "summary": "O2 Academy Oxford",
+   "details": "Security -- Bag Policy: Large bags including rucksacks are not allowed. There are no facilities to leave large bags or luggage. If you really have to bring a bag -- and it's preferable you don't, please make sure it's small. Only one small bag per person is permitted and it must not be bigger than A4 size. Height: 28.7cm Width: 21cm Depth 15cm",
+   "address": "190 Cowley Road, OX4 1UE",
+   "website": "https://www.ticketmaster.co.uk/fell-out-boy-black-charade-l1nkn-oxford-13-02-2027/event/3E00648C25BC81E8",
+   "when": "Sat 13 Feb · 18:30",
+   "startsAt": "2027-02-13T18:30:00Z",
+   "imageURL": "https://s1.ticketm.net/dam/a/cb6/96164924-9c2c-4400-a2d9-fa2e4728ecb6_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "venue": "O2 Academy Oxford",
+   "source": "ticketmaster"
+  },
+  {
    "id": "ev-63af0f5bf1f2",
    "name": "Joanne McNally: Pinotphile",
    "categories": [
@@ -269,9 +251,9 @@
    "details": "Live at New Theatre Oxford.",
    "address": "George Street, OX1 2AG",
    "website": "https://theatre.ticketmaster.co.uk/book/1J2ZW-trainspotting-the-musical/#perf=1J2ZW-2&date=2027-02-15&time=7.30PM",
-   "when": "Mon 15 Feb · 19:30",
+   "when": "Mon 15 Feb – Wed 17 Feb",
    "startsAt": "2027-02-15T19:30:00Z",
-   "endsAt": "2027-02-16T19:30:00Z",
+   "endsAt": "2027-02-17T19:30:00Z",
    "imageURL": "https://s1.ticketm.net/dam/a/39c/5f0a8de7-00b5-4a6a-bbb8-fed32018539c_SOURCE",
    "venue": "New Theatre Oxford",
    "source": "ticketmaster"
