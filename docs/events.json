@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T12:16:14Z",
- "count": 17,
+ "updated": "2026-12-24T12:24:09Z",
+ "count": 18,
  "events": [
   {
    "id": "evensong",
@@ -291,6 +291,24 @@
    "when": "Fri 12 Feb · 19:30",
    "startsAt": "2027-02-12T19:30:00Z",
    "imageURL": "https://s1.ticketm.net/dam/a/b0b/e57feacc-fcb0-4721-b769-0711a22d1b0b_SOURCE",
+   "venue": "Glee Club Oxford",
+   "source": "ticketmaster"
+  },
+  {
+   "id": "ev-20bea70132f0",
+   "name": "Abi Clarke - Just Tell Me When It's Over",
+   "categories": [
+    "events"
+   ],
+   "latitude": 51.753229,
+   "longitude": -1.266159,
+   "summary": "Comedy · Glee Club Oxford",
+   "details": "Seating for this show is unallocated. All wheelchair/accessibility tickets and PA comps are to be booked directly with The Glee Club box office and all queries should be forwarded to access@glee.co.uk before placing a booking.",
+   "address": "The Bullingdon 162 Cowley Rd, OX4 1UE",
+   "website": "https://www.ticketmaster.co.uk/abi-clarke-just-tell-me-when-oxford-21-02-2027/event/1F006542D9DC84C7",
+   "when": "Sun 21 Feb · 19:30",
+   "startsAt": "2027-02-21T19:30:00Z",
+   "imageURL": "https://s1.ticketm.net/dam/a/c9f/81c108a8-f7c4-4067-946a-0b9124e04c9f_SOURCE",
    "venue": "Glee Club Oxford",
    "source": "ticketmaster"
   },
