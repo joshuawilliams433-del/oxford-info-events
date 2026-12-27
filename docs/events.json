@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T11:38:59Z",
- "count": 18,
+ "updated": "2026-12-27T11:45:48Z",
+ "count": 19,
  "events": [
   {
    "id": "evensong",
@@ -255,6 +255,24 @@
    "startsAt": "2027-02-15T19:30:00Z",
    "endsAt": "2027-02-20T19:30:00Z",
    "imageURL": "https://s1.ticketm.net/dam/a/39c/5f0a8de7-00b5-4a6a-bbb8-fed32018539c_SOURCE",
+   "venue": "New Theatre Oxford",
+   "source": "ticketmaster"
+  },
+  {
+   "id": "ev-a6249706a74e",
+   "name": "An Evening with The Fast Show",
+   "categories": [
+    "events"
+   ],
+   "latitude": 51.754,
+   "longitude": -1.26035,
+   "summary": "Theatre · New Theatre Oxford",
+   "details": "Live at New Theatre Oxford.",
+   "address": "George Street, OX1 2AG",
+   "website": "https://www.ticketmaster.co.uk/an-evening-with-the-fast-show-oxford-24-02-2027/event/36006545DB276B07",
+   "when": "Wed 24 Feb · 19:30",
+   "startsAt": "2027-02-24T19:30:00Z",
+   "imageURL": "https://s1.ticketm.net/dam/a/f8e/d72e47a9-c38f-4518-a808-861ce1c94f8e_SOURCE",
    "venue": "New Theatre Oxford",
    "source": "ticketmaster"
   },
