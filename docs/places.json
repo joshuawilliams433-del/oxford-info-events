@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T13:37:36Z",
- "count": 579,
+ "updated": "2027-01-02T12:10:31Z",
+ "count": 578,
  "places": [
   {
    "id": "osm-n231413379",
@@ -10308,27 +10308,6 @@
    "kind": "cafe",
    "cuisines": [
     "coffee_shop"
-   ],
-   "chain": false,
-   "source": "osm"
-  },
-  {
-   "id": "osm-w1028941285",
-   "name": "The Old Bookbinders",
-   "categories": [
-    "food"
-   ],
-   "latitude": 51.75856,
-   "longitude": -1.269748,
-   "summary": "French pub · Victor Street",
-   "details": "Outdoor seating",
-   "address": "17-18 Victor Street, OX2 6BT",
-   "hours": "Tu-Sa 12:00-24:00; Su 16:00-23:00",
-   "website": "https://craftybelle.uk/oldbookbinders/",
-   "phone": "+44 1865 553549",
-   "kind": "pub",
-   "cuisines": [
-    "french"
    ],
    "chain": false,
    "source": "osm"

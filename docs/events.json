@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T13:37:29Z",
- "count": 21,
+ "updated": "2027-01-02T12:10:25Z",
+ "count": 20,
  "events": [
   {
    "id": "evensong",
@@ -19,25 +19,6 @@
    "when": "Most evenings — check times",
    "venue": "Christ Church Cathedral",
    "source": "curated"
-  },
-  {
-   "id": "ev-d4ee9f184c44",
-   "name": "Out of the Deep",
-   "categories": [
-    "events"
-   ],
-   "latitude": 51.7586,
-   "longitude": -1.2556,
-   "summary": "Oxford University Museum of Natural History",
-   "details": "Out of the Deep About Out of the Deep Every Saturday, families can drop in to the Museum of the History of Science for Out of the Deep, a hands-on session exploring the fascinating world of marine reptiles. Between 11.00am and 1.00pm, visitors of all ages can handle real specimens and learn more about creatures that once lived beneath the waves. The event is free and requires no booking. Please note there are no sessions on 04 April (Easter weekend) or 26 December. Tickets Please see important booking information below. Booking information Ticket prices: Free event Dates & times: Every…",
-   "address": "Oxford University Museum of Natural History, Parks Road, Oxford, Oxfordshire",
-   "website": "https://theoxfordmagazine.com/event/out-of-the-deep/2027-01-02/",
-   "when": "Sat 2 Jan · 11:00",
-   "startsAt": "2027-01-02T11:00:00Z",
-   "endsAt": "2027-01-02T13:00:00Z",
-   "imageURL": "https://theoxfordmagazine.com/wp-content/uploads/Out-of-the-Deep.webp",
-   "venue": "Oxford University Museum of Natural History",
-   "source": "The Oxford Magazine"
   },
   {
    "id": "ev-b4acb0bd5d3e",
